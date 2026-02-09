@@ -1,6 +1,6 @@
 @import url("https://cdn.jsdelivivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css");
 
-*{
+* {
     --primary-color: #4361ee;
     --primary-dark: #3a56d4;
     --secondary-color: #7209b7;
@@ -377,6 +377,7 @@ a {
     background: var(--primary-color);
     transform: translateY(-3px);
 }
+
 
 
 .animate__animated {
